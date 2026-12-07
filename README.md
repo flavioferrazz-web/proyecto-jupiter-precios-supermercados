@@ -34,10 +34,11 @@ Trabajo Fin de Máster del Máster en Data Analytics de Pontia (2026). Analizamo
 
 ## Mi aportación
 
-Me encargué de **Hipercor** y del análisis de **estrategia de proximidad**:
+Me encargué de **Hipercor**, del análisis de **estrategia de proximidad** y del **diseño del informe en Power BI**:
 
 - **Scraper con Python y Selenium** (`scraper_hipercor.py`): recorre las 12 secciones del supermercado online, gestiona la paginación, el banner de cookies y los reintentos. Al corregir la lógica de paginación y añadir las categorías que faltaban, el dataset pasó de unos 4.000 a más de 17.000 productos.
 - **Limpieza de datos** (`Limpieza_Hipercor.ipynb`): procesa los tres meses en un único notebook. Extrae el formato del envase desde la URL con expresiones regulares, corrige decimales perdidos y packs, trata outliers, reasigna las categorías a la nomenclatura común y valida los precios entre periodos. Resultado: 17.022 productos en julio, 13.424 en septiembre y 16.538 en octubre.
+- **Diseño del informe en Power BI:** layout completo del dashboard del proyecto, con navegación por secciones (Datos, Precio, Surtido, Cercanía, Cliente y Conclusiones), estilo visual común y organización de los indicadores para contar la historia de los datos.
 - **Estrategia de proximidad:** distribución de tiendas por provincia y cadena en Power BI.
 
 ---
@@ -48,7 +49,7 @@ Me encargué de **Hipercor** y del análisis de **estrategia de proximidad**:
 |---|---|
 | `scraper_hipercor.py` | Extracción de productos de Hipercor con Selenium |
 | `Limpieza_Hipercor.ipynb` | Limpieza y validación de los datos de Hipercor |
-| `conclusiones.png` | Resumen de conclusiones del proyecto |
+| `conclusiones.png` | Página de conclusiones del informe en Power BI |
 
 ---
 
@@ -60,7 +61,7 @@ Python (pandas, NumPy, Selenium, expresiones regulares) · Google Colab · Power
 
 ## Equipo
 
-- **Flávio Ferraz:** Hipercor y estrategia de proximidad
+- **Flávio Ferraz:** Hipercor, estrategia de proximidad y diseño del informe en Power BI
 - **Luciana:** Carrefour
 - **Gabi:** Alcampo
 - **Carles:** Mercadona
